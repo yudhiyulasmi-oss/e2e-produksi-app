@@ -1,0 +1,12 @@
+
+{
+  "name": "E2E PRODUKSI",
+  "short_name": "E2E Produksi",
+  "description": "Sistem Informasi End-to-End Produksi",
+  "start_url": "/e2e-produksi-app/",
+  "scope": "/e2e-produksi-app/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#12345a"
+}
