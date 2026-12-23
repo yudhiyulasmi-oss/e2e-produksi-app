@@ -1,12 +1,15 @@
-```html
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#12345a">
-  <meta name="description" content="Aplikasi E2E Produksi">
+  <meta name="description" content="Sistem Informasi End-to-End Produksi">
+
   <title>E2E PRODUKSI</title>
+
+  <link rel="manifest" href="/e2e-produksi-app/manifest.json">
 
   <style>
     * {
@@ -36,7 +39,7 @@
     }
 
     .logo {
-      font-size: 48px;
+      font-size: 52px;
       margin-bottom: 12px;
     }
 
@@ -93,6 +96,17 @@
       E2E PRODUKSI
     </div>
   </main>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(
+          "/e2e-produksi-app/service-worker.js"
+        ).catch(function (error) {
+          console.error("Service Worker gagal:", error);
+        });
+      });
+    }
+  </script>
 </body>
 </html>
-```
